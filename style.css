@@ -11,3 +11,5 @@ progress{width:100%;height:10px;accent-color:#418bff}#liveTimer{font-size:2.5rem
 
 /* Searchable exercise metadata dropdowns */
 .metadata74{display:grid;gap:10px;margin:12px 0}.metadata74[hidden]{display:none}.metadata-field74{min-width:0}.meta-label74{display:block;color:var(--muted,#a3b4ca);font-size:.88rem;margin-bottom:5px}.metadata-field74 details{border:1px solid #344258;border-radius:9px;background:#101925;padding:0;margin:0}.metadata-field74 summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;padding:11px;list-style:none;min-height:44px}.metadata-field74 summary::-webkit-details-marker{display:none}.meta-panel74{padding:8px;display:grid;gap:6px}.meta-results74{max-height:180px;overflow-y:auto;display:grid;gap:4px}.meta-results74 button{text-align:left;min-height:40px;white-space:normal}.meta-results74 button[aria-pressed=true]{border-color:#3989ff;color:#a9ccff}.meta-value74{overflow-wrap:anywhere}
+
+.analytics-toggle76{min-height:40px;font-size:1.1rem}.analytics-content76{padding-top:8px}.analytics-toggle76+small{display:block;margin-top:4px}
